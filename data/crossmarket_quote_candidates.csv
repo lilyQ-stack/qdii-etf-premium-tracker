@@ -1,0 +1,4 @@
+trade_date,asset,sina_code,source,quote_date,quote_time,quote_value_candidate,raw_field_index,instrument_label,observed_at_cst,quote_age_seconds,verification_status
+20261203,USD_CNY_ONSHORE,USDCNY,Sina Finance,2026-12-03,14:31:01,6.6636,8,美元人民币,2026-12-03T14:31:37.098409+08:00,36.1,raw_source_label_and_freshness_only_not_NAV_usable
+20261203,SP500_FUTURE_CANDIDATE,hf_ES,Sina Finance,2026-12-03,14:31:39,7411.250,0,标普500指数期货,2026-12-03T14:31:37.098409+08:00,-1.9,raw_source_label_and_freshness_only_not_NAV_usable
+20261203,NASDAQ_FUTURE_CANDIDATE,hf_NQ,Sina Finance,2026-12-03,14:31:39,27532.900,0,纳斯达克指数期货,2026-12-03T14:31:37.098409+08:00,-1.9,raw_source_label_and_freshness_only_not_NAV_usable
