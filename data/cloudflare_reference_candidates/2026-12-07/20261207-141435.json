@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "source": "Tencent Finance",
+  "captured_at_cst": "2026-12-07T14:14:35+08:00",
+  "scheduled_at_utc": "2026-12-07T06:14:35.000Z",
+  "source_field_indexes": {
+    "price": 3,
+    "timestamp": 30,
+    "premium": 77,
+    "reference": 78,
+    "historic_nav": 81
+  },
+  "official_iopv_verified": false,
+  "exact_1400_minute_bar": false,
+  "warning": "UNOFFICIAL vendor reference premium candidate; NOT exchange IOPV or trading signal",
+  "instruments": {
+    "159612": {
+      "code": "159612",
+      "source_timestamp_cst": "2026-12-07T14:14:30+08:00",
+      "snapshot_price_cny": "1.971",
+      "reference_value_cny": "1.8155",
+      "feed_premium_pct": "8.57",
+      "recalculated_premium_pct": 8.5651,
+      "historical_nav_candidate_cny": "1.8417",
+      "data_quality": "Tencent_same_snapshot_coherent_unofficial_reference"
+    },
+    "159696": {
+      "code": "159696",
+      "source_timestamp_cst": "2026-12-07T14:14:33+08:00",
+      "snapshot_price_cny": "1.990",
+      "reference_value_cny": "1.6731",
+      "feed_premium_pct": "18.94",
+      "recalculated_premium_pct": 18.9409,
+      "historical_nav_candidate_cny": "1.7175",
+      "data_quality": "Tencent_same_snapshot_coherent_unofficial_reference"
+    },
+    "513650": {
+      "code": "513650",
+      "source_timestamp_cst": "2026-12-07T14:14:32+08:00",
+      "snapshot_price_cny": "1.902",
+      "reference_value_cny": "1.7634",
+      "feed_premium_pct": "7.86",
+      "recalculated_premium_pct": 7.8598,
+      "historical_nav_candidate_cny": "1.7895",
+      "data_quality": "Tencent_same_snapshot_coherent_unofficial_reference"
+    },
+    "513870": {
+      "code": "513870",
+      "source_timestamp_cst": "2026-12-07T14:14:34+08:00",
+      "snapshot_price_cny": "1.979",
+      "reference_value_cny": "1.7104",
+      "feed_premium_pct": "15.70",
+      "recalculated_premium_pct": 15.7039,
+      "historical_nav_candidate_cny": "1.7562",
+      "data_quality": "Tencent_same_snapshot_coherent_unofficial_reference"
+    }
+  }
+}
