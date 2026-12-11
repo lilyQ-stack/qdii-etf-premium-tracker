@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "source": "Tencent Finance",
+  "captured_at_cst": "2026-12-11T14:04:35+08:00",
+  "scheduled_at_utc": "2026-12-11T06:04:35.000Z",
+  "source_field_indexes": {
+    "price": 3,
+    "timestamp": 30,
+    "premium": 77,
+    "reference": 78,
+    "historic_nav": 81
+  },
+  "official_iopv_verified": false,
+  "exact_1400_minute_bar": false,
+  "warning": "UNOFFICIAL vendor reference premium candidate; NOT exchange IOPV or trading signal",
+  "instruments": {
+    "159612": {
+      "code": "159612",
+      "source_timestamp_cst": "2026-12-11T14:04:21+08:00",
+      "snapshot_price_cny": "1.938",
+      "reference_value_cny": "1.7538",
+      "feed_premium_pct": "10.50",
+      "recalculated_premium_pct": 10.5029,
+      "historical_nav_candidate_cny": "1.8057",
+      "data_quality": "Tencent_same_snapshot_coherent_unofficial_reference"
+    },
+    "159696": {
+      "code": "159696",
+      "source_timestamp_cst": "2026-12-11T14:04:27+08:00",
+      "snapshot_price_cny": "1.923",
+      "reference_value_cny": "1.6164",
+      "feed_premium_pct": "18.97",
+      "recalculated_premium_pct": 18.9681,
+      "historical_nav_candidate_cny": "1.6712",
+      "data_quality": "Tencent_same_snapshot_coherent_unofficial_reference"
+    },
+    "513650": {
+      "code": "513650",
+      "source_timestamp_cst": "2026-12-11T14:04:34+08:00",
+      "snapshot_price_cny": "1.864",
+      "reference_value_cny": "1.7030",
+      "feed_premium_pct": "9.45",
+      "recalculated_premium_pct": 9.4539,
+      "historical_nav_candidate_cny": "1.7548",
+      "data_quality": "Tencent_same_snapshot_coherent_unofficial_reference"
+    },
+    "513870": {
+      "code": "513870",
+      "source_timestamp_cst": "2026-12-11T14:04:35+08:00",
+      "snapshot_price_cny": "1.920",
+      "reference_value_cny": "1.6523",
+      "feed_premium_pct": "16.20",
+      "recalculated_premium_pct": 16.2017,
+      "historical_nav_candidate_cny": "1.7088",
+      "data_quality": "Tencent_same_snapshot_coherent_unofficial_reference"
+    }
+  }
+}
