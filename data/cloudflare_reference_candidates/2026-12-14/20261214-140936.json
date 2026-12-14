@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "source": "Tencent Finance",
+  "captured_at_cst": "2026-12-14T14:09:36+08:00",
+  "scheduled_at_utc": "2026-12-14T06:09:35.000Z",
+  "source_field_indexes": {
+    "price": 3,
+    "timestamp": 30,
+    "premium": 77,
+    "reference": 78,
+    "historic_nav": 81
+  },
+  "official_iopv_verified": false,
+  "exact_1400_minute_bar": false,
+  "warning": "UNOFFICIAL vendor reference premium candidate; NOT exchange IOPV or trading signal",
+  "instruments": {
+    "159612": {
+      "code": "159612",
+      "source_timestamp_cst": "2026-12-14T14:09:33+08:00",
+      "snapshot_price_cny": "1.968",
+      "reference_value_cny": "1.7581",
+      "feed_premium_pct": "11.94",
+      "recalculated_premium_pct": 11.939,
+      "historical_nav_candidate_cny": "1.7523",
+      "data_quality": "Tencent_same_snapshot_coherent_unofficial_reference"
+    },
+    "159696": {
+      "code": "159696",
+      "source_timestamp_cst": "2026-12-14T14:09:33+08:00",
+      "snapshot_price_cny": "1.956",
+      "reference_value_cny": "1.6378",
+      "feed_premium_pct": "19.43",
+      "recalculated_premium_pct": 19.4285,
+      "historical_nav_candidate_cny": "1.6163",
+      "data_quality": "Tencent_same_snapshot_coherent_unofficial_reference"
+    },
+    "513650": {
+      "code": "513650",
+      "source_timestamp_cst": "2026-12-14T14:09:32+08:00",
+      "snapshot_price_cny": "1.900",
+      "reference_value_cny": "1.7086",
+      "feed_premium_pct": "11.20",
+      "recalculated_premium_pct": 11.2022,
+      "historical_nav_candidate_cny": "1.7029",
+      "data_quality": "Tencent_same_snapshot_coherent_unofficial_reference"
+    },
+    "513870": {
+      "code": "513870",
+      "source_timestamp_cst": "2026-12-14T14:09:32+08:00",
+      "snapshot_price_cny": "1.954",
+      "reference_value_cny": "1.6749",
+      "feed_premium_pct": "16.66",
+      "recalculated_premium_pct": 16.6637,
+      "historical_nav_candidate_cny": "1.6527",
+      "data_quality": "Tencent_same_snapshot_coherent_unofficial_reference"
+    }
+  }
+}
