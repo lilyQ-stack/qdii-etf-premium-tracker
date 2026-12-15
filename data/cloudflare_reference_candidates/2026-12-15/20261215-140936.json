@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "source": "Tencent Finance",
+  "captured_at_cst": "2026-12-15T14:09:36+08:00",
+  "scheduled_at_utc": "2026-12-15T06:09:35.000Z",
+  "source_field_indexes": {
+    "price": 3,
+    "timestamp": 30,
+    "premium": 77,
+    "reference": 78,
+    "historic_nav": 81
+  },
+  "official_iopv_verified": false,
+  "exact_1400_minute_bar": false,
+  "warning": "UNOFFICIAL vendor reference premium candidate; NOT exchange IOPV or trading signal",
+  "instruments": {
+    "159612": {
+      "code": "159612",
+      "source_timestamp_cst": "2026-12-15T14:09:30+08:00",
+      "snapshot_price_cny": "1.973",
+      "reference_value_cny": "1.7376",
+      "feed_premium_pct": "13.55",
+      "recalculated_premium_pct": 13.5474,
+      "historical_nav_candidate_cny": "1.7581",
+      "data_quality": "Tencent_same_snapshot_coherent_unofficial_reference"
+    },
+    "159696": {
+      "code": "159696",
+      "source_timestamp_cst": "2026-12-15T14:09:33+08:00",
+      "snapshot_price_cny": "1.950",
+      "reference_value_cny": "1.6147",
+      "feed_premium_pct": "20.77",
+      "recalculated_premium_pct": 20.7655,
+      "historical_nav_candidate_cny": "1.6379",
+      "data_quality": "Tencent_same_snapshot_coherent_unofficial_reference"
+    },
+    "513650": {
+      "code": "513650",
+      "source_timestamp_cst": "2026-12-15T14:09:34+08:00",
+      "snapshot_price_cny": "1.904",
+      "reference_value_cny": "1.6881",
+      "feed_premium_pct": "12.79",
+      "recalculated_premium_pct": 12.7895,
+      "historical_nav_candidate_cny": "1.7086",
+      "data_quality": "Tencent_same_snapshot_coherent_unofficial_reference"
+    },
+    "513870": {
+      "code": "513870",
+      "source_timestamp_cst": "2026-12-15T14:09:33+08:00",
+      "snapshot_price_cny": "1.954",
+      "reference_value_cny": "1.6508",
+      "feed_premium_pct": "18.37",
+      "recalculated_premium_pct": 18.3669,
+      "historical_nav_candidate_cny": "1.6747",
+      "data_quality": "Tencent_same_snapshot_coherent_unofficial_reference"
+    }
+  }
+}
