@@ -150,3 +150,6 @@ code,nav_date,nav_cny,source_class,source,source_url,record_type,pcf_announcemen
 159696,2026-12-22,1.7126,fund_manager_page,efunds,https://www.efunds.com.cn/fund/159696_org.shtml,reported_unit_nav,,2026-12-23T23:36:41.167018+08:00,candidate_manual_review_required,false
 513650,2026-12-22,1.7689,third_party_page,Sina Finance,https://stock.finance.sina.com.cn/fundInfo/view/FundInfo_LSJZ.php?symbol=513650,reported_unit_nav,,2026-12-23T23:36:41.167018+08:00,candidate_not_manager_corroborated,false
 159612,2026-12-21,1.8287,third_party_page,Sina Finance,https://stock.finance.sina.com.cn/fundInfo/view/FundInfo_LSJZ.php?symbol=159612,reported_unit_nav,,2026-12-23T23:36:41.167018+08:00,candidate_not_manager_corroborated,false
+513870,2026-12-22,1.7512,fund_manager_page,fullgoal,https://www.fullgoal.com.cn/fundDetail/513870/index.html,PCF_previous_nav,2026-12-24,2026-12-24T23:29:42.697310+08:00,candidate_manual_review_required,false
+159696,2026-12-23,1.7340,fund_manager_page,efunds,https://www.efunds.com.cn/fund/159696_org.shtml,reported_unit_nav,,2026-12-24T23:29:42.697310+08:00,candidate_manual_review_required,false
+159612,2026-12-22,1.8203,third_party_page,Sina Finance,https://stock.finance.sina.com.cn/fundInfo/view/FundInfo_LSJZ.php?symbol=159612,reported_unit_nav,,2026-12-24T23:29:42.697310+08:00,candidate_not_manager_corroborated,false
