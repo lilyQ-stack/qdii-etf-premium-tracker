@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "source": "Tencent Finance",
+  "captured_at_cst": "2026-12-30T14:09:36+08:00",
+  "scheduled_at_utc": "2026-12-30T06:09:35.000Z",
+  "source_field_indexes": {
+    "price": 3,
+    "timestamp": 30,
+    "premium": 77,
+    "reference": 78,
+    "historic_nav": 81
+  },
+  "official_iopv_verified": false,
+  "exact_1400_minute_bar": false,
+  "warning": "UNOFFICIAL vendor reference premium candidate; NOT exchange IOPV or trading signal",
+  "instruments": {
+    "159612": {
+      "code": "159612",
+      "source_timestamp_cst": "2026-12-30T14:09:33+08:00",
+      "snapshot_price_cny": "2.023",
+      "reference_value_cny": "1.8374",
+      "feed_premium_pct": "10.10",
+      "recalculated_premium_pct": 10.1012,
+      "historical_nav_candidate_cny": "1.8440",
+      "data_quality": "Tencent_same_snapshot_coherent_unofficial_reference"
+    },
+    "159696": {
+      "code": "159696",
+      "source_timestamp_cst": "2026-12-30T14:09:27+08:00",
+      "snapshot_price_cny": "2.041",
+      "reference_value_cny": "1.7251",
+      "feed_premium_pct": "18.31",
+      "recalculated_premium_pct": 18.312,
+      "historical_nav_candidate_cny": "1.7360",
+      "data_quality": "Tencent_same_snapshot_coherent_unofficial_reference"
+    },
+    "513650": {
+      "code": "513650",
+      "source_timestamp_cst": "2026-12-30T14:09:35+08:00",
+      "snapshot_price_cny": "1.926",
+      "reference_value_cny": "1.7855",
+      "feed_premium_pct": "7.87",
+      "recalculated_premium_pct": 7.8689,
+      "historical_nav_candidate_cny": "1.7921",
+      "data_quality": "Tencent_same_snapshot_coherent_unofficial_reference"
+    },
+    "513870": {
+      "code": "513870",
+      "source_timestamp_cst": "2026-12-30T14:09:35+08:00",
+      "snapshot_price_cny": "2.065",
+      "reference_value_cny": "1.7639",
+      "feed_premium_pct": "17.07",
+      "recalculated_premium_pct": 17.0701,
+      "historical_nav_candidate_cny": "1.7751",
+      "data_quality": "Tencent_same_snapshot_coherent_unofficial_reference"
+    }
+  }
+}
