@@ -126,3 +126,7 @@ trade_date,code,source,minute,minute_price_cny,observed_at_cst,minute_precision,
 20261230,513870,tencent_minute,1400,2.064,2026-12-30T22:00:36.186476+08:00,minute_label_not_exchange_tick,217450,44828794.00,reachable
 20261230,159612,tencent_minute,1400,2.022,2026-12-30T22:00:36.186476+08:00,minute_label_not_exchange_tick,38513,7783509.50,reachable
 20261230,159696,tencent_minute,1400,2.039,2026-12-30T22:00:36.186476+08:00,minute_label_not_exchange_tick,149604,30461943.80,reachable
+20261231,513650,tencent_minute,1400,1.896,2026-12-31T22:17:14.104485+08:00,minute_label_not_exchange_tick,2715111,514844065.80,reachable
+20261231,513870,tencent_minute,1400,2.039,2026-12-31T22:17:14.104485+08:00,minute_label_not_exchange_tick,149276,30449680.49,reachable
+20261231,159612,tencent_minute,1400,1.989,2026-12-31T22:17:14.104485+08:00,minute_label_not_exchange_tick,112433,22420697.98,reachable
+20261231,159696,tencent_minute,1400,2.019,2026-12-31T22:17:14.104485+08:00,minute_label_not_exchange_tick,129859,26227479.45,reachable
